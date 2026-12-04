@@ -1,0 +1,6 @@
+{
+  "name": "Aldeia Pet Hotel e Day Care",
+  "description": "Resort premium para cães e gatos. Hospedagem Pet, Day Care, Banho e Tosa, Piscina e Recreação e Adestramento com carinho, segurança e bem-estar animal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
